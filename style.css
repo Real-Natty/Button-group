@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.btn-group {
+  margin-top: 5rem;
+  padding: 2rem;
+  display: flex;
+}
+.btn-group button {
+  padding: 10px;
+  border: none;
+}
+.btn-group .red {
+  background: red;
+  color: #fff;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+.btn-group .red:hover {
+  background: rgb(205, 32, 32);
+}
+.btn-group .yellow {
+  background: yellow;
+}
+.btn-group .yellow:hover {
+  background: rgb(221, 221, 39);
+}
+.btn-group .green {
+  background: green;
+  color: #fff;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+.btn-group .green:hover {
+  background: rgb(30, 172, 30);
+}
